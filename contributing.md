@@ -22,7 +22,7 @@
 
 <!-- BUTON 1 -->
 <div align="center">
-  <a href="https://share.google/63C0YaT7EdB1pwmUM">
+  <a href="https://share.google/7BWg6OfWXqwrUNLI3">
     <img src="https://img.shields.io/badge/ŞİMDİ_İNDİR-9B30FF?style=for_the_badge&logo=github&labelColor=1A1A1A&color=9B30FF" alt="Download" />
   </a>
 </div>
@@ -273,7 +273,7 @@ Araç ve skin paketleri, 2026 döngüsündeki oyun değişikliklerine uyum sağl
 
 <!-- BUTON 3 -->
 <div align="center">
-  <a href="https://share.google/63C0YaT7EdB1pwmUM">
+  <a href="https://share.google/7BWg6OfWXqwrUNLI3">
     <img src="https://img.shields.io/badge/ŞİMDİ_DENEYİN-9B30FF?style=for_the_badge&logo=github&labelColor=1A1A1A&color=9B30FF" alt="Download" />
   </a>
 </div>
